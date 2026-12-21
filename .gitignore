@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+.env
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Local database
+inventory_database.db
+
+# Temporary notebook export
+docs/notebook_code_export.py
+
+# Dataset files (download separately)
+data/raw/
+data/processed/

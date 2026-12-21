@@ -1,0 +1,7 @@
+Module,File Exists,Records,Missing Values,Test Status
+Forecast,True,150,0,PASSED
+Inventory,True,5,0,PASSED
+Reorder,True,5,0,PASSED
+EOQ,True,5,0,PASSED
+Model Comparison,True,20,0,PASSED
+Best Models,True,5,0,PASSED
